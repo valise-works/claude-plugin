@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valise": {
+      "type": "http",
+      "url": "https://api.valise.works/mcp"
+    }
+  }
+}

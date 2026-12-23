@@ -1,0 +1,16 @@
+{
+  "name": "valise",
+  "displayName": "Valise",
+  "version": "1.0.0",
+  "description": "Work with your Valise art inventory: look up artworks, contacts, exhibitions and press, and record new ones.",
+  "author": { "name": "Valise", "url": "https://valise.works" },
+  "homepage": "https://valise.works",
+  "license": "MIT",
+  "keywords": ["art", "artists", "inventory", "artwork", "exhibitions"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://valise.works/help/connected-apps",
+  "supportUrl": "https://valise.works/contact",
+  "privacyPolicyUrl": "https://valise.works/privacy",
+  "termsOfServiceUrl": "https://valise.works/terms",
+  "network": { "hosts": ["api.valise.works", "valise.works"] }
+}

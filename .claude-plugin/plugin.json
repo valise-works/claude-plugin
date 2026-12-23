@@ -11,6 +11,5 @@
   "documentationUrl": "https://valise.works/help/connected-apps",
   "supportUrl": "https://valise.works/contact",
   "privacyPolicyUrl": "https://valise.works/privacy",
-  "termsOfServiceUrl": "https://valise.works/terms",
-  "network": { "hosts": ["api.valise.works", "valise.works"] }
+  "termsOfServiceUrl": "https://valise.works/terms"
 }

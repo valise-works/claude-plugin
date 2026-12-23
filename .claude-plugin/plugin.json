@@ -5,6 +5,7 @@
   "description": "Work with your Valise art inventory: look up artworks, contacts, exhibitions and press, and record new ones.",
   "author": { "name": "Valise", "url": "https://valise.works" },
   "homepage": "https://valise.works",
+  "repository": "https://github.com/valise-works/claude-plugin",
   "license": "MIT",
   "keywords": ["art", "artists", "inventory", "artwork", "exhibitions"],
   "icon": "./.claude-plugin/icon.png",
